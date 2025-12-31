@@ -1,0 +1,26 @@
+# Compiled contracts
+target/
+*.sierra
+*.casm
+
+# Build artifacts
+build/
+out/
+
+# Scarb
+.scarb/
+
+# Dependencies
+Scarb.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+
+# Test artifacts
+.test_cache/
+
